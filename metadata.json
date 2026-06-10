@@ -1,0 +1,6 @@
+{
+  "name": "Generador de Clases por Temática",
+  "description": "Una herramienta interactiva impulsada por IA para diseñar y generar de forma completa lecciones educativas, explicaciones, actividades y cuestionarios en base a cualquier temática seleccionada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
